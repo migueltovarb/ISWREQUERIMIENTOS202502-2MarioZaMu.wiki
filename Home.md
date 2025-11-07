@@ -20,4 +20,5 @@ Mario Alberto Zambrano Muñoz
 
 # Información del Curso
 Materia: Ingeniería de Requisitos
+
 Período Académico: 2025-02
