@@ -15,6 +15,15 @@ Toda la documentación formal del sistema, incluyendo la Especificación de Requ
 
 Este documento representa el entregable técnico que define de manera detallada las funcionalidades, restricciones, interfaces y características que deben implementarse durante el desarrollo del sistema, garantizando trazabilidad y consistencia en todas las etapas del ciclo de vida del software.
 
+# Diagrama de historias de usuario
+
+<img width="1360" height="663" alt="image" src="https://github.com/user-attachments/assets/9116393e-644c-4012-9e4b-28375ad65616" />
+
+<img width="1178" height="664" alt="image" src="https://github.com/user-attachments/assets/513886b1-b51d-4aef-b711-f9ceeeaa30de" />
+
+<img width="1218" height="544" alt="image" src="https://github.com/user-attachments/assets/c9615f31-15ca-4e84-b2d2-ea608fd33f2f" />
+
+
 # Autor
 Mario Alberto Zambrano Muñoz
 
